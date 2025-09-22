@@ -1,0 +1,9 @@
+.calculate {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(0deg, #BEC4FE, #FFF7FA);
+}
+
+.card {
+    background: linear-gradient(117.76deg, rgba(255, 255, 255, 0.7) -7.21%, rgba(255, 255, 255, 0.5) 118.08%);
+}
